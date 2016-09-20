@@ -1,0 +1,12 @@
+### WooYellowCube V2.3R2
+- ART file from Product can't be sent with duplicate SKU
+- ART : Weight and length are now converted to YellowCube standard
+- ART status 100 check before changing status
+- Fixing CRON_response call
+- Logging WAB fix on Activity logs 
+- Logging sorting on Activity logs
+- Activity logs, we now display the product SKU
+- Activity logs, we now display the correct order number
+- EAN integration by the plugin
+- WAR logging in Activity logs
+- PHP shortcodes removing for compatibility
