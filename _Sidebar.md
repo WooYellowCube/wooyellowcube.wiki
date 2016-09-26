@@ -1,1 +1,2 @@
-Demo
+* [**Plugins compatibility**](#)
+* [WooCommerce Chained Products](#)
